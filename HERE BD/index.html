@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HERE BD — Luxury Redefined</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- ========== CUSTOM CURSOR ========== -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- ========== LOADER ========== -->
+    <div class="loader" id="loader">
+        <div class="loader-logo">HERE BD</div>
+        <div class="loader-bar">
+            <div class="loader-fill"></div>
+        </div>
+        <div class="loader-text">CURATING LUXURY...</div>
+    </div>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-left">
+            <span class="nav-logo">HERE BD</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#sneakers" class="nav-link active">SNEAKERS</a></li>
+            <li><a href="#watches" class="nav-link">WATCHES</a></li>
+            <li><a href="#shirts" class="nav-link">SHIRTS</a></li>
+            <li><a href="#pants" class="nav-link">PANTS</a></li>
+            <li><a href="#glasses" class="nav-link">GLASSES</a></li>
+        </ul>
+        <div class="nav-right">
+            <button class="nav-icon-btn" id="searchBtn" aria-label="Search"><svg width="18" height="18" fill="none"
+                    stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                    <circle cx="11" cy="11" r="8" />
+                    <path d="m21 21-4.35-4.35" />
+                </svg></button>
+            <button class="nav-icon-btn" id="cartBtn" aria-label="Cart">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                    <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+                    <line x1="3" y1="6" x2="21" y2="6" />
+                    <path d="M16 10a4 4 0 0 1-8 0" />
+                </svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </button>
+            <button class="ai-toggle-btn" id="aiToggleBtn">AI STYLIST</button>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" id="home">
+        <div class="hero-bg-text">HERE</div>
+        <div class="hero-content">
+            <div class="hero-tag">NEW COLLECTION 2025</div>
+            <h1 class="hero-title">STEP INTO<br /><em>THE LEGEND</em></h1>
+            <p class="hero-sub">Crafted for those who refuse the ordinary.<br />Worn by those who define extraordinary.
+            </p>
+            <div class="hero-btns">
+                <a href="#sneakers" class="btn-gold">SHOP SNEAKERS</a>
+                <a href="#watches" class="btn-outline">EXPLORE ALL</a>
+            </div>
+        </div>
+        
+        <div class="hero-img-wrap">
+            <div class="hero-img-placeholder">
+                <img src="YOUR_HERO_IMAGE.png" alt="Hero Sneaker" class="hero-img"/>
+                
+            </div>
+            <div class="hero-gold-ring"></div>
+        </div>
+        <div class="hero-scroll-hint">
+            <span>SCROLL</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ========== MARQUEE ========== -->
+    <div class="marquee-wrap">
+        <div class="marquee-track">
+            <span>SNEAKERS</span><span class="dot">✦</span>
+            <span>WATCHES</span><span class="dot">✦</span>
+            <span>SHIRTS</span><span class="dot">✦</span>
+            <span>PANTS</span><span class="dot">✦</span>
+            <span>GLASSES</span><span class="dot">✦</span>
+            <span>SNEAKERS</span><span class="dot">✦</span>
+            <span>WATCHES</span><span class="dot">✦</span>
+            <span>SHIRTS</span><span class="dot">✦</span>
+            <span>PANTS</span><span class="dot">✦</span>
+            <span>GLASSES</span><span class="dot">✦</span>
+            <span>SNEAKERS</span><span class="dot">✦</span>
+            <span>WATCHES</span><span class="dot">✦</span>
+        </div>
+    </div>
+
+    <!-- ========== SNEAKERS SECTION ========== -->
+    <section class="product-section" id="sneakers">
+        <div class="section-header">
+            <div class="section-tag">MAIN COLLECTION</div>
+            <h2 class="section-title">SNEAKERS</h2>
+            <p class="section-sub">Where street meets luxury. Each pair a statement.</p>
+        </div>
+        <div class="products-grid" id="sneakersGrid">
+            <!-- JS দিয়ে dynamically load হবে -->
+        </div>
+    </section>
+
+    <!-- ========== WATCHES SECTION ========== -->
+    <section class="product-section alt-bg" id="watches">
+        <div class="section-header">
+            <div class="section-tag">TIMEPIECES</div>
+            <h2 class="section-title">WATCHES</h2>
+            <p class="section-sub">Precision on your wrist. Luxury in every tick.</p>
+        </div>
+        <div class="products-grid" id="watchesGrid"></div>
+    </section>
+
+    <!-- ========== SHIRTS SECTION ========== -->
+    <section class="product-section" id="shirts">
+        <div class="section-header">
+            <div class="section-tag">APPAREL</div>
+            <h2 class="section-title">SHIRTS</h2>
+            <p class="section-sub">Refined fabric. Uncompromising fit.</p>
+        </div>
+        <div class="products-grid" id="shirtsGrid"></div>
+    </section>
+
+    <!-- ========== PANTS SECTION ========== -->
+    <section class="product-section alt-bg" id="pants">
+        <div class="section-header">
+            <div class="section-tag">APPAREL</div>
+            <h2 class="section-title">PANTS</h2>
+            <p class="section-sub">Tailored perfection. From boardroom to boulevard.</p>
+        </div>
+        <div class="products-grid" id="pantsGrid"></div>
+    </section>
+
+    <!-- ========== GLASSES SECTION ========== -->
+    <section class="product-section" id="glasses">
+        <div class="section-header">
+            <div class="section-tag">EYEWEAR</div>
+            <h2 class="section-title">GLASSES</h2>
+            <p class="section-sub">See the world differently. In style.</p>
+        </div>
+        <div class="products-grid" id="glassesGrid"></div>
+    </section>
+
+    <!-- ========== CART SIDEBAR ========== -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>YOUR BAG</h3>
+            <button class="cart-close" id="cartClose">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty" id="cartEmpty">
+                <svg width="48" height="48" fill="none" stroke="#c9a227" stroke-width="1" viewBox="0 0 24 24">
+                    <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+                    <line x1="3" y1="6" x2="21" y2="6" />
+                    <path d="M16 10a4 4 0 0 1-8 0" />
+                </svg>
+                <p>Your bag is empty</p>
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display:none">
+            <div class="cart-total-row">
+                <span>SUBTOTAL</span>
+                <span id="cartTotal">৳0</span>
+            </div>
+            <button class="btn-gold full-width">CHECKOUT</button>
+            <p class="cart-note">Free shipping on orders above ৳5,000</p>
+        </div>
+    </aside>
+
+    <!-- ========== AI STYLIST ========== -->
+    <div class="ai-panel" id="aiPanel">
+        <div class="ai-header">
+            <div class="ai-title-wrap">
+                <div class="ai-dot"></div>
+                <span class="ai-title">HERE AI STYLIST</span>
+            </div>
+            <button class="ai-close" id="aiClose">✕</button>
+        </div>
+        <div class="ai-messages" id="aiMessages">
+            <div class="ai-msg ai-msg--bot">
+                <div class="ai-avatar">H</div>
+                <div class="ai-bubble">Welcome to HERE BD. I'm your personal AI stylist. Ask me anything — outfit ideas,
+                    sizing, style tips, or product recommendations. 👑</div>
+            </div>
+        </div>
+        <div class="ai-input-wrap">
+            <input type="text" class="ai-input" id="aiInput" placeholder="Ask your stylist..." />
+            <button class="ai-send" id="aiSend">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <line x1="22" y1="2" x2="11" y2="13" />
+                    <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                </svg>
+            </button>
+        </div>
+        <div class="ai-suggestions">
+            <button class="ai-chip" onclick="sendAIMessage('Suggest a luxury outfit for me')">Outfit idea</button>
+            <button class="ai-chip" onclick="sendAIMessage('What sneakers are trending?')">Trending sneakers</button>
+            <button class="ai-chip" onclick="sendAIMessage('Help me pick a watch')">Pick a watch</button>
+        </div>
+    </div>
+
+    <!-- ========== PRODUCT MODAL ========== -->
+    <div class="modal-overlay" id="modalOverlay"></div>
+    <div class="product-modal" id="productModal">
+        <button class="modal-close" id="modalClose">✕</button>
+        <div class="modal-content" id="modalContent"></div>
+    </div>
+
+    <!-- ========== TOAST ========== -->
+    <div class="toast" id="toast"></div>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <div class="footer-logo">HERE BD</div>
+                <p class="footer-tagline">Luxury Redefined.<br />Bangladesh's Premium Destination.</p>
+            </div>
+            <div class="footer-links-col">
+                <h4>SHOP</h4>
+                <a href="#sneakers">Sneakers</a>
+                <a href="#watches">Watches</a>
+                <a href="#shirts">Shirts</a>
+                <a href="#pants">Pants</a>
+                <a href="#glasses">Glasses</a>
+            </div>
+            <div class="footer-links-col">
+                <h4>INFO</h4>
+                <a href="#">About HERE BD</a>
+                <a href="#">Authenticity</a>
+                <a href="#">Shipping Policy</a>
+                <a href="#">Exchange & Returns</a>
+               
+            </div>
+            <div class="footer-links-col">
+                <h4>CONNECT</h4>
+                <a href="https://www.instagram.com/montasir_12/" target="_blank">Instagram</a>
+                <a href="https://www.facebook.com/here2bd/" target="_blank">Facebook</a>
+                <a href="https://wa.me/8801575802939" target="_blank">WhatsApp</a>
+                <a href="https://www.tiktok.com/@here_bangladesh" target="_blank">TikTok</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2024 HERE BD. MHP All rights reserved.</span>
+            <span>Bangladesh</span>
+        </div>
+    </footer>
+
+    <script src="products.js"></script>
+    <script src="cart.js"></script>
+    <script src="ai.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
